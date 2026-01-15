@@ -1,0 +1,12 @@
+C:\Users\user1\Documents\שעורי תכנות דיני\dottnet_malca\practicod\CvSite\CvSite.Service\bin\Debug\net8.0\CvSite.Service.deps.json
+C:\Users\user1\Documents\שעורי תכנות דיני\dottnet_malca\practicod\CvSite\CvSite.Service\bin\Debug\net8.0\CvSite.Service.dll
+C:\Users\user1\Documents\שעורי תכנות דיני\dottnet_malca\practicod\CvSite\CvSite.Service\bin\Debug\net8.0\CvSite.Service.pdb
+C:\Users\user1\Documents\שעורי תכנות דיני\dottnet_malca\practicod\CvSite\CvSite.Service\obj\Debug\net8.0\CvSite.Service.csproj.AssemblyReference.cache
+C:\Users\user1\Documents\שעורי תכנות דיני\dottnet_malca\practicod\CvSite\CvSite.Service\obj\Debug\net8.0\CvSite.Service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user1\Documents\שעורי תכנות דיני\dottnet_malca\practicod\CvSite\CvSite.Service\obj\Debug\net8.0\CvSite.Service.AssemblyInfoInputs.cache
+C:\Users\user1\Documents\שעורי תכנות דיני\dottnet_malca\practicod\CvSite\CvSite.Service\obj\Debug\net8.0\CvSite.Service.AssemblyInfo.cs
+C:\Users\user1\Documents\שעורי תכנות דיני\dottnet_malca\practicod\CvSite\CvSite.Service\obj\Debug\net8.0\CvSite.Service.csproj.CoreCompileInputs.cache
+C:\Users\user1\Documents\שעורי תכנות דיני\dottnet_malca\practicod\CvSite\CvSite.Service\obj\Debug\net8.0\CvSite.Service.dll
+C:\Users\user1\Documents\שעורי תכנות דיני\dottnet_malca\practicod\CvSite\CvSite.Service\obj\Debug\net8.0\refint\CvSite.Service.dll
+C:\Users\user1\Documents\שעורי תכנות דיני\dottnet_malca\practicod\CvSite\CvSite.Service\obj\Debug\net8.0\CvSite.Service.pdb
+C:\Users\user1\Documents\שעורי תכנות דיני\dottnet_malca\practicod\CvSite\CvSite.Service\obj\Debug\net8.0\ref\CvSite.Service.dll

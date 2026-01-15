@@ -1,0 +1,183 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user1\\Documents\\\u05E9\u05E2\u05D5\u05E8\u05D9 \u05EA\u05DB\u05E0\u05D5\u05EA \u05D3\u05D9\u05E0\u05D9\\dottnet_malca\\practicod\\CvSite\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ECE1AE17-D25A-45FB-90C8-7E4275D7547C}|CvSite.Service\\CvSite.Service.csproj|c:\\users\\user1\\documents\\\u05E9\u05E2\u05D5\u05E8\u05D9 \u05EA\u05DB\u05E0\u05D5\u05EA \u05D3\u05D9\u05E0\u05D9\\dottnet_malca\\practicod\\cvsite\\cvsite.service\\githubservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECE1AE17-D25A-45FB-90C8-7E4275D7547C}|CvSite.Service\\CvSite.Service.csproj|solutionrelative:cvsite.service\\githubservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECE1AE17-D25A-45FB-90C8-7E4275D7547C}|CvSite.Service\\CvSite.Service.csproj|c:\\users\\user1\\documents\\\u05E9\u05E2\u05D5\u05E8\u05D9 \u05EA\u05DB\u05E0\u05D5\u05EA \u05D3\u05D9\u05E0\u05D9\\dottnet_malca\\practicod\\cvsite\\cvsite.service\\cachedgithubservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECE1AE17-D25A-45FB-90C8-7E4275D7547C}|CvSite.Service\\CvSite.Service.csproj|solutionrelative:cvsite.service\\cachedgithubservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECE1AE17-D25A-45FB-90C8-7E4275D7547C}|CvSite.Service\\CvSite.Service.csproj|c:\\users\\user1\\documents\\\u05E9\u05E2\u05D5\u05E8\u05D9 \u05EA\u05DB\u05E0\u05D5\u05EA \u05D3\u05D9\u05E0\u05D9\\dottnet_malca\\practicod\\cvsite\\cvsite.service\\igithubservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECE1AE17-D25A-45FB-90C8-7E4275D7547C}|CvSite.Service\\CvSite.Service.csproj|solutionrelative:cvsite.service\\igithubservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECE1AE17-D25A-45FB-90C8-7E4275D7547C}|CvSite.Service\\CvSite.Service.csproj|c:\\users\\user1\\documents\\\u05E9\u05E2\u05D5\u05E8\u05D9 \u05EA\u05DB\u05E0\u05D5\u05EA \u05D3\u05D9\u05E0\u05D9\\dottnet_malca\\practicod\\cvsite\\cvsite.service\\portfoliorepoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECE1AE17-D25A-45FB-90C8-7E4275D7547C}|CvSite.Service\\CvSite.Service.csproj|solutionrelative:cvsite.service\\portfoliorepoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECE1AE17-D25A-45FB-90C8-7E4275D7547C}|CvSite.Service\\CvSite.Service.csproj|c:\\users\\user1\\documents\\\u05E9\u05E2\u05D5\u05E8\u05D9 \u05EA\u05DB\u05E0\u05D5\u05EA \u05D3\u05D9\u05E0\u05D9\\dottnet_malca\\practicod\\cvsite\\cvsite.service\\githuboptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECE1AE17-D25A-45FB-90C8-7E4275D7547C}|CvSite.Service\\CvSite.Service.csproj|solutionrelative:cvsite.service\\githuboptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3EACB83-B675-4BC5-9060-0699EECB6D06}|CvSite.Api\\CvSite.Api.csproj|c:\\users\\user1\\documents\\\u05E9\u05E2\u05D5\u05E8\u05D9 \u05EA\u05DB\u05E0\u05D5\u05EA \u05D3\u05D9\u05E0\u05D9\\dottnet_malca\\practicod\\cvsite\\cvsite.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3EACB83-B675-4BC5-9060-0699EECB6D06}|CvSite.Api\\CvSite.Api.csproj|solutionrelative:cvsite.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user1\\AppData\\Roaming\\Microsoft\\UserSecrets\\9cdc35be-d86c-4288-86ea-e4f79ba274a4\\secrets.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECE1AE17-D25A-45FB-90C8-7E4275D7547C}|CvSite.Service\\CvSite.Service.csproj|c:\\users\\user1\\documents\\\u05E9\u05E2\u05D5\u05E8\u05D9 \u05EA\u05DB\u05E0\u05D5\u05EA \u05D3\u05D9\u05E0\u05D9\\dottnet_malca\\practicod\\cvsite\\cvsite.service\\cvsite.service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{ECE1AE17-D25A-45FB-90C8-7E4275D7547C}|CvSite.Service\\CvSite.Service.csproj|solutionrelative:cvsite.service\\cvsite.service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3EACB83-B675-4BC5-9060-0699EECB6D06}|CvSite.Api\\CvSite.Api.csproj|c:\\users\\user1\\documents\\\u05E9\u05E2\u05D5\u05E8\u05D9 \u05EA\u05DB\u05E0\u05D5\u05EA \u05D3\u05D9\u05E0\u05D9\\dottnet_malca\\practicod\\cvsite\\cvsite.api\\cvsite.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{B3EACB83-B675-4BC5-9060-0699EECB6D06}|CvSite.Api\\CvSite.Api.csproj|solutionrelative:cvsite.api\\cvsite.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3EACB83-B675-4BC5-9060-0699EECB6D06}|CvSite.Api\\CvSite.Api.csproj|c:\\users\\user1\\documents\\\u05E9\u05E2\u05D5\u05E8\u05D9 \u05EA\u05DB\u05E0\u05D5\u05EA \u05D3\u05D9\u05E0\u05D9\\dottnet_malca\\practicod\\cvsite\\cvsite.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B3EACB83-B675-4BC5-9060-0699EECB6D06}|CvSite.Api\\CvSite.Api.csproj|solutionrelative:cvsite.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CachedGitHubService.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Documents\\\u05E9\u05E2\u05D5\u05E8\u05D9 \u05EA\u05DB\u05E0\u05D5\u05EA \u05D3\u05D9\u05E0\u05D9\\dottnet_malca\\practicod\\CvSite\\CvSite.Service\\CachedGitHubService.cs",
+              "RelativeDocumentMoniker": "CvSite.Service\\CachedGitHubService.cs",
+              "ToolTip": "C:\\Users\\user1\\Documents\\\u05E9\u05E2\u05D5\u05E8\u05D9 \u05EA\u05DB\u05E0\u05D5\u05EA \u05D3\u05D9\u05E0\u05D9\\dottnet_malca\\practicod\\CvSite\\CvSite.Service\\CachedGitHubService.cs",
+              "RelativeToolTip": "CvSite.Service\\CachedGitHubService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T03:12:55.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PortfolioRepoItem.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Documents\\\u05E9\u05E2\u05D5\u05E8\u05D9 \u05EA\u05DB\u05E0\u05D5\u05EA \u05D3\u05D9\u05E0\u05D9\\dottnet_malca\\practicod\\CvSite\\CvSite.Service\\PortfolioRepoItem.cs",
+              "RelativeDocumentMoniker": "CvSite.Service\\PortfolioRepoItem.cs",
+              "ToolTip": "C:\\Users\\user1\\Documents\\\u05E9\u05E2\u05D5\u05E8\u05D9 \u05EA\u05DB\u05E0\u05D5\u05EA \u05D3\u05D9\u05E0\u05D9\\dottnet_malca\\practicod\\CvSite\\CvSite.Service\\PortfolioRepoItem.cs",
+              "RelativeToolTip": "CvSite.Service\\PortfolioRepoItem.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T03:06:59.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Documents\\\u05E9\u05E2\u05D5\u05E8\u05D9 \u05EA\u05DB\u05E0\u05D5\u05EA \u05D3\u05D9\u05E0\u05D9\\dottnet_malca\\practicod\\CvSite\\CvSite.Api\\Program.cs",
+              "RelativeDocumentMoniker": "CvSite.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\user1\\Documents\\\u05E9\u05E2\u05D5\u05E8\u05D9 \u05EA\u05DB\u05E0\u05D5\u05EA \u05D3\u05D9\u05E0\u05D9\\dottnet_malca\\practicod\\CvSite\\CvSite.Api\\Program.cs",
+              "RelativeToolTip": "CvSite.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHUAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T02:57:57.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CvSite.Service.csproj",
+              "DocumentMoniker": "C:\\Users\\user1\\Documents\\\u05E9\u05E2\u05D5\u05E8\u05D9 \u05EA\u05DB\u05E0\u05D5\u05EA \u05D3\u05D9\u05E0\u05D9\\dottnet_malca\\practicod\\CvSite\\CvSite.Service\\CvSite.Service.csproj",
+              "RelativeDocumentMoniker": "CvSite.Service\\CvSite.Service.csproj",
+              "ToolTip": "C:\\Users\\user1\\Documents\\\u05E9\u05E2\u05D5\u05E8\u05D9 \u05EA\u05DB\u05E0\u05D5\u05EA \u05D3\u05D9\u05E0\u05D9\\dottnet_malca\\practicod\\CvSite\\CvSite.Service\\CvSite.Service.csproj",
+              "RelativeToolTip": "CvSite.Service\\CvSite.Service.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-04T02:41:24.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GitHubOptions.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Documents\\\u05E9\u05E2\u05D5\u05E8\u05D9 \u05EA\u05DB\u05E0\u05D5\u05EA \u05D3\u05D9\u05E0\u05D9\\dottnet_malca\\practicod\\CvSite\\CvSite.Service\\GitHubOptions.cs",
+              "RelativeDocumentMoniker": "CvSite.Service\\GitHubOptions.cs",
+              "ToolTip": "C:\\Users\\user1\\Documents\\\u05E9\u05E2\u05D5\u05E8\u05D9 \u05EA\u05DB\u05E0\u05D5\u05EA \u05D3\u05D9\u05E0\u05D9\\dottnet_malca\\practicod\\CvSite\\CvSite.Service\\GitHubOptions.cs",
+              "RelativeToolTip": "CvSite.Service\\GitHubOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T02:50:42.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "secrets.json",
+              "DocumentMoniker": "C:\\Users\\user1\\AppData\\Roaming\\Microsoft\\UserSecrets\\9cdc35be-d86c-4288-86ea-e4f79ba274a4\\secrets.json",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\AppData\\Roaming\\Microsoft\\UserSecrets\\9cdc35be-d86c-4288-86ea-e4f79ba274a4\\secrets.json",
+              "ToolTip": "C:\\Users\\user1\\AppData\\Roaming\\Microsoft\\UserSecrets\\9cdc35be-d86c-4288-86ea-e4f79ba274a4\\secrets.json",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\AppData\\Roaming\\Microsoft\\UserSecrets\\9cdc35be-d86c-4288-86ea-e4f79ba274a4\\secrets.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-04T02:49:23.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GitHubService.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Documents\\\u05E9\u05E2\u05D5\u05E8\u05D9 \u05EA\u05DB\u05E0\u05D5\u05EA \u05D3\u05D9\u05E0\u05D9\\dottnet_malca\\practicod\\CvSite\\CvSite.Service\\GitHubService.cs",
+              "RelativeDocumentMoniker": "CvSite.Service\\GitHubService.cs",
+              "ToolTip": "C:\\Users\\user1\\Documents\\\u05E9\u05E2\u05D5\u05E8\u05D9 \u05EA\u05DB\u05E0\u05D5\u05EA \u05D3\u05D9\u05E0\u05D9\\dottnet_malca\\practicod\\CvSite\\CvSite.Service\\GitHubService.cs",
+              "RelativeToolTip": "CvSite.Service\\GitHubService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwEcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T02:43:10.19Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IGitHubService.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Documents\\\u05E9\u05E2\u05D5\u05E8\u05D9 \u05EA\u05DB\u05E0\u05D5\u05EA \u05D3\u05D9\u05E0\u05D9\\dottnet_malca\\practicod\\CvSite\\CvSite.Service\\IGitHubService.cs",
+              "RelativeDocumentMoniker": "CvSite.Service\\IGitHubService.cs",
+              "ToolTip": "C:\\Users\\user1\\Documents\\\u05E9\u05E2\u05D5\u05E8\u05D9 \u05EA\u05DB\u05E0\u05D5\u05EA \u05D3\u05D9\u05E0\u05D9\\dottnet_malca\\practicod\\CvSite\\CvSite.Service\\IGitHubService.cs",
+              "RelativeToolTip": "CvSite.Service\\IGitHubService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T02:42:24.265Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CvSite.Api.http",
+              "DocumentMoniker": "C:\\Users\\user1\\Documents\\\u05E9\u05E2\u05D5\u05E8\u05D9 \u05EA\u05DB\u05E0\u05D5\u05EA \u05D3\u05D9\u05E0\u05D9\\dottnet_malca\\practicod\\CvSite\\CvSite.Api\\CvSite.Api.http",
+              "RelativeDocumentMoniker": "CvSite.Api\\CvSite.Api.http",
+              "ToolTip": "C:\\Users\\user1\\Documents\\\u05E9\u05E2\u05D5\u05E8\u05D9 \u05EA\u05DB\u05E0\u05D5\u05EA \u05D3\u05D9\u05E0\u05D9\\dottnet_malca\\practicod\\CvSite\\CvSite.Api\\CvSite.Api.http",
+              "RelativeToolTip": "CvSite.Api\\CvSite.Api.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-12-04T02:57:41.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\user1\\Documents\\\u05E9\u05E2\u05D5\u05E8\u05D9 \u05EA\u05DB\u05E0\u05D5\u05EA \u05D3\u05D9\u05E0\u05D9\\dottnet_malca\\practicod\\CvSite\\CvSite.Api\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "CvSite.Api\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\user1\\Documents\\\u05E9\u05E2\u05D5\u05E8\u05D9 \u05EA\u05DB\u05E0\u05D5\u05EA \u05D3\u05D9\u05E0\u05D9\\dottnet_malca\\practicod\\CvSite\\CvSite.Api\\appsettings.Development.json",
+              "RelativeToolTip": "CvSite.Api\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-04T02:58:24.172Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
